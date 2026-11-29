@@ -1,9 +1,9 @@
 {
-  "cached_at": "2026-11-28T14:47:59.305Z",
+  "cached_at": "2026-11-29T14:48:23.656Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
-      "userRatingCount": 713,
+      "userRatingCount": 714,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -33,7 +33,7 @@
     },
     "Claypot Coffee House": {
       "rating": 4.8,
-      "userRatingCount": 499,
+      "userRatingCount": 500,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 7:00 PM",
         "Tuesday: 8:00 AM – 7:00 PM",
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3369,
+      "userRatingCount": 3370,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -78,7 +78,7 @@
     },
     "Mocha House": {
       "rating": 4.6,
-      "userRatingCount": 253,
+      "userRatingCount": 252,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
         "Tuesday: 6:00 AM – 10:00 PM",
@@ -363,7 +363,7 @@
     },
     "Borage": {
       "rating": 4.5,
-      "userRatingCount": 557,
+      "userRatingCount": 559,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 7:00 AM – 2:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 465,
+      "userRatingCount": 469,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -468,7 +468,7 @@
     },
     "Parlor Public House": {
       "rating": 4.5,
-      "userRatingCount": 641,
+      "userRatingCount": 642,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 5:00 PM",
         "Tuesday: 8:00 AM – 5:00 PM",
@@ -483,7 +483,7 @@
     },
     "Cafe Patachou - East Carmel": {
       "rating": 4.6,
-      "userRatingCount": 833,
+      "userRatingCount": 834,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -535,7 +535,7 @@
     },
     "Ascend Coffee": {
       "rating": 4.8,
-      "userRatingCount": 362,
+      "userRatingCount": 363,
       "weekdayDescriptions": [
         "Monday: 6:30 AM – 4:00 PM",
         "Tuesday: 6:30 AM – 4:00 PM",
@@ -565,7 +565,7 @@
     },
     "Mariam Coffee - Indy": {
       "rating": 4.5,
-      "userRatingCount": 155,
+      "userRatingCount": 156,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 836,
+      "userRatingCount": 837,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -640,7 +640,7 @@
     },
     "Indie Coffee Roasters - Carmel Smoky Row": {
       "rating": 4.7,
-      "userRatingCount": 435,
+      "userRatingCount": 118,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -650,8 +650,8 @@
         "Saturday: 7:00 AM – 5:00 PM",
         "Sunday: 9:00 AM – 3:00 PM"
       ],
-      "nationalPhoneNumber": "(317) 993-3443",
-      "websiteURI": "http://www.indiecoffeeroasters.com/"
+      "nationalPhoneNumber": "(317) 795-0201",
+      "websiteURI": "https://www.indiecoffeeroasters.com/"
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
@@ -715,7 +715,7 @@
     },
     "Red Door Cafe": {
       "rating": 4.9,
-      "userRatingCount": 132,
+      "userRatingCount": 133,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 4:00 PM",
         "Tuesday: 8:00 AM – 4:00 PM",
@@ -775,7 +775,7 @@
     },
     "Milk & Honey Coffeehouse": {
       "rating": 4.6,
-      "userRatingCount": 192,
+      "userRatingCount": 193,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 3:00 PM",
         "Tuesday: 6:00 AM – 3:00 PM",
@@ -835,7 +835,7 @@
     },
     "Coat Check Coffee": {
       "rating": 4.7,
-      "userRatingCount": 1041,
+      "userRatingCount": 1042,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -864,19 +864,11 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.7,
-      "userRatingCount": 294,
-      "weekdayDescriptions": [
-        "Monday: 8:30 AM – 8:30 PM",
-        "Tuesday: 8:30 AM – 8:30 PM",
-        "Wednesday: 8:30 AM – 8:30 PM",
-        "Thursday: 8:30 AM – 8:30 PM",
-        "Friday: 8:30 AM – 8:30 PM",
-        "Saturday: 8:30 AM – 8:30 PM",
-        "Sunday: 8:30 AM – 8:30 PM"
-      ],
-      "nationalPhoneNumber": "(463) 202-2117",
-      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
+      "rating": 4.8,
+      "userRatingCount": 31,
+      "weekdayDescriptions": [],
+      "nationalPhoneNumber": "(317) 388-5676",
+      "websiteURI": "https://illuminecoffee.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -910,7 +902,7 @@
     },
     "Gold Leaf Indy": {
       "rating": 4.8,
-      "userRatingCount": 484,
+      "userRatingCount": 485,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 9:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
