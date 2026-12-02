@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-11-30T17:53:35.582Z",
+  "cached_at": "2026-12-02T00:46:58.078Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3371,
+      "userRatingCount": 3372,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -77,7 +77,7 @@
       "websiteURI": "https://www.spiceandtea.com/noblesville-in"
     },
     "Mocha House": {
-      "rating": 4.6,
+      "rating": 4.7,
       "userRatingCount": 252,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
@@ -138,7 +138,7 @@
     },
     "Prufrock Coffee Company - Carmel": {
       "rating": 4.5,
-      "userRatingCount": 162,
+      "userRatingCount": 163,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 6:00 PM",
         "Tuesday: 7:00 AM – 6:00 PM",
@@ -168,7 +168,7 @@
     },
     "Bovaconti Coffee - Indy": {
       "rating": 4.8,
-      "userRatingCount": 805,
+      "userRatingCount": 806,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -275,13 +275,13 @@
       "rating": 4.2,
       "userRatingCount": 175,
       "weekdayDescriptions": [
-        "Monday: 6:00 AM – 4:00 PM",
-        "Tuesday: 6:00 AM – 4:00 PM",
-        "Wednesday: 6:00 AM – 4:00 PM",
-        "Thursday: 6:00 AM – 4:00 PM",
-        "Friday: 6:00 AM – 4:00 PM",
-        "Saturday: 6:00 AM – 4:00 PM",
-        "Sunday: 6:00 AM – 4:00 PM"
+        "Monday: 6:00 AM – 5:00 PM",
+        "Tuesday: 6:00 AM – 5:00 PM",
+        "Wednesday: 6:00 AM – 5:00 PM",
+        "Thursday: 6:00 AM – 5:00 PM",
+        "Friday: 6:00 AM – 5:00 PM",
+        "Saturday: 6:00 AM – 5:00 PM",
+        "Sunday: 6:00 AM – 5:00 PM"
       ],
       "nationalPhoneNumber": "(317) 556-1250",
       "websiteURI": "https://www.bluecollarcoffee.net/"
@@ -303,7 +303,7 @@
     },
     "Cafe Patachou - Clay Terrace": {
       "rating": 4.5,
-      "userRatingCount": 560,
+      "userRatingCount": 561,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1498,
+      "userRatingCount": 1499,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -438,7 +438,7 @@
     },
     "Bovaconti Coffee - Carmel": {
       "rating": 4.7,
-      "userRatingCount": 213,
+      "userRatingCount": 214,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -520,7 +520,7 @@
     },
     "Gaia Coffee": {
       "rating": 4.6,
-      "userRatingCount": 227,
+      "userRatingCount": 228,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -640,7 +640,7 @@
     },
     "Indie Coffee Roasters - Carmel Smoky Row": {
       "rating": 4.7,
-      "userRatingCount": 118,
+      "userRatingCount": 435,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -650,8 +650,8 @@
         "Saturday: 7:00 AM – 5:00 PM",
         "Sunday: 9:00 AM – 3:00 PM"
       ],
-      "nationalPhoneNumber": "(317) 795-0201",
-      "websiteURI": "https://www.indiecoffeeroasters.com/"
+      "nationalPhoneNumber": "(317) 993-3443",
+      "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
@@ -864,19 +864,19 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.7,
-      "userRatingCount": 295,
+      "rating": 4.8,
+      "userRatingCount": 273,
       "weekdayDescriptions": [
-        "Monday: 8:30 AM – 8:30 PM",
-        "Tuesday: 8:30 AM – 8:30 PM",
-        "Wednesday: 8:30 AM – 8:30 PM",
-        "Thursday: 8:30 AM – 8:30 PM",
-        "Friday: 8:30 AM – 8:30 PM",
-        "Saturday: 8:30 AM – 8:30 PM",
-        "Sunday: 8:30 AM – 8:30 PM"
+        "Monday: 7:00 AM – 3:00 PM",
+        "Tuesday: 7:00 AM – 3:00 PM",
+        "Wednesday: 7:00 AM – 3:00 PM",
+        "Thursday: 7:00 AM – 3:00 PM",
+        "Friday: 7:00 AM – 3:00 PM",
+        "Saturday: 8:00 AM – 3:00 PM",
+        "Sunday: Closed"
       ],
-      "nationalPhoneNumber": "(463) 202-2117",
-      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
+      "nationalPhoneNumber": "(317) 426-4030",
+      "websiteURI": "https://www.bluemindroasting.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -895,7 +895,7 @@
     },
     "MOTW Coffee and Pastries - Fishers": {
       "rating": 4.8,
-      "userRatingCount": 547,
+      "userRatingCount": 548,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 1:00 PM",
         "Tuesday: 7:00 AM – 1:00 PM",
@@ -925,7 +925,7 @@
     },
     "Rivet Coffee - Westfield": {
       "rating": 4.6,
-      "userRatingCount": 512,
+      "userRatingCount": 513,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
