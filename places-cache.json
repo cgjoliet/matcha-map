@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-03T05:56:59.365Z",
+  "cached_at": "2026-12-04T06:37:08.791Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3372,
+      "userRatingCount": 3373,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -213,7 +213,7 @@
     },
     "Leviathan Bakehouse": {
       "rating": 4.7,
-      "userRatingCount": 713,
+      "userRatingCount": 714,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -242,8 +242,8 @@
       "websiteURI": "https://prufrock-coffee.com/"
     },
     "Tinker Coffee on Market": {
-      "rating": 4.5,
-      "userRatingCount": 117,
+      "rating": 4.6,
+      "userRatingCount": 118,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 4:00 PM",
         "Tuesday: 6:00 AM – 4:00 PM",
@@ -363,7 +363,7 @@
     },
     "Borage": {
       "rating": 4.5,
-      "userRatingCount": 559,
+      "userRatingCount": 560,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 7:00 AM – 2:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1500,
+      "userRatingCount": 1501,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -407,8 +407,8 @@
       "websiteURI": "https://yafagoldencoffeeusa.com/"
     },
     "Blue Mind Coffee": {
-      "rating": 4.8,
-      "userRatingCount": 273,
+      "rating": 4.9,
+      "userRatingCount": 274,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -617,7 +617,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 841,
+      "userRatingCount": 843,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -767,7 +767,7 @@
     },
     "Milk & Honey Coffeehouse": {
       "rating": 4.6,
-      "userRatingCount": 193,
+      "userRatingCount": 194,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 3:00 PM",
         "Tuesday: 6:00 AM – 3:00 PM",
@@ -827,7 +827,7 @@
     },
     "Coat Check Coffee": {
       "rating": 4.7,
-      "userRatingCount": 1043,
+      "userRatingCount": 1044,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -856,19 +856,11 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.7,
-      "userRatingCount": 296,
-      "weekdayDescriptions": [
-        "Monday: 8:30 AM – 8:30 PM",
-        "Tuesday: 8:30 AM – 8:30 PM",
-        "Wednesday: 8:30 AM – 8:30 PM",
-        "Thursday: 8:30 AM – 8:30 PM",
-        "Friday: 8:30 AM – 8:30 PM",
-        "Saturday: 8:30 AM – 8:30 PM",
-        "Sunday: 8:30 AM – 8:30 PM"
-      ],
-      "nationalPhoneNumber": "(463) 202-2117",
-      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
+      "rating": 4.8,
+      "userRatingCount": 31,
+      "weekdayDescriptions": [],
+      "nationalPhoneNumber": "(317) 388-5676",
+      "websiteURI": "https://illuminecoffee.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
