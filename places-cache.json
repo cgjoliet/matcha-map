@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-04T06:37:08.791Z",
+  "cached_at": "2026-12-05T14:57:01.259Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3373,
+      "userRatingCount": 3374,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -153,7 +153,7 @@
     },
     "Black House Café": {
       "rating": 4.6,
-      "userRatingCount": 390,
+      "userRatingCount": 391,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 5:00 PM",
         "Tuesday: 8:00 AM – 5:00 PM",
@@ -168,7 +168,7 @@
     },
     "Bovaconti Coffee - Indy": {
       "rating": 4.8,
-      "userRatingCount": 807,
+      "userRatingCount": 808,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -198,7 +198,7 @@
     },
     "Provider Café": {
       "rating": 4.6,
-      "userRatingCount": 686,
+      "userRatingCount": 688,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -213,7 +213,7 @@
     },
     "Leviathan Bakehouse": {
       "rating": 4.7,
-      "userRatingCount": 714,
+      "userRatingCount": 715,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -468,7 +468,7 @@
     },
     "Parlor Public House": {
       "rating": 4.5,
-      "userRatingCount": 643,
+      "userRatingCount": 644,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 5:00 PM",
         "Tuesday: 8:00 AM – 5:00 PM",
@@ -596,13 +596,21 @@
     "Eli Coffee Co": {
       "rating": 5,
       "userRatingCount": 22,
-      "weekdayDescriptions": [],
+      "weekdayDescriptions": [
+        "Monday: Closed",
+        "Tuesday: 7:00 AM – 12:00 PM",
+        "Wednesday: 7:00 AM – 12:00 PM",
+        "Thursday: 7:00 AM – 12:00 PM",
+        "Friday: 7:00 AM – 12:00 PM",
+        "Saturday: 8:00 AM – 12:00 PM",
+        "Sunday: Closed"
+      ],
       "nationalPhoneNumber": null,
       "websiteURI": "http://elicoffeeco.com/"
     },
     "Cafe Patachou - Broad Ripple": {
       "rating": 4.6,
-      "userRatingCount": 1162,
+      "userRatingCount": 1163,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -617,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 843,
+      "userRatingCount": 845,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -692,7 +700,7 @@
     },
     "Georgia Street Grind": {
       "rating": 4.8,
-      "userRatingCount": 414,
+      "userRatingCount": 415,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 12:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -737,7 +745,7 @@
     },
     "Cafe Patachou - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 195,
+      "userRatingCount": 196,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -856,11 +864,19 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.8,
-      "userRatingCount": 31,
-      "weekdayDescriptions": [],
-      "nationalPhoneNumber": "(317) 388-5676",
-      "websiteURI": "https://illuminecoffee.com/"
+      "rating": 4.7,
+      "userRatingCount": 296,
+      "weekdayDescriptions": [
+        "Monday: 8:30 AM – 8:30 PM",
+        "Tuesday: 8:30 AM – 8:30 PM",
+        "Wednesday: 8:30 AM – 8:30 PM",
+        "Thursday: 8:30 AM – 8:30 PM",
+        "Friday: 8:30 AM – 8:30 PM",
+        "Saturday: 8:30 AM – 8:30 PM",
+        "Sunday: 8:30 AM – 8:30 PM"
+      ],
+      "nationalPhoneNumber": "(463) 202-2117",
+      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -924,7 +940,7 @@
     },
     "Hanger Coffee": {
       "rating": 4.9,
-      "userRatingCount": 5088,
+      "userRatingCount": 5089,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
