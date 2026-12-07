@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-06T14:55:38.954Z",
+  "cached_at": "2026-12-07T17:57:48.731Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -70,7 +70,7 @@
         "Wednesday: 10:00 AM – 6:00 PM",
         "Thursday: 10:00 AM – 6:00 PM",
         "Friday: 10:00 AM – 6:00 PM",
-        "Saturday: 10:00 AM – 6:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
         "Sunday: 11:00 AM – 5:00 PM"
       ],
       "nationalPhoneNumber": "(317) 526-6836",
@@ -123,7 +123,7 @@
     },
     "Mansion Society": {
       "rating": 4.6,
-      "userRatingCount": 288,
+      "userRatingCount": 289,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -168,7 +168,7 @@
     },
     "Bovaconti Coffee - Indy": {
       "rating": 4.8,
-      "userRatingCount": 808,
+      "userRatingCount": 809,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -333,7 +333,7 @@
     },
     "Good Vibes Cafe Indy": {
       "rating": 4.7,
-      "userRatingCount": 298,
+      "userRatingCount": 299,
       "weekdayDescriptions": [
         "Monday: 8:30 AM – 8:30 PM",
         "Tuesday: 8:30 AM – 8:30 PM",
@@ -358,7 +358,7 @@
         "Saturday: Closed",
         "Sunday: Closed"
       ],
-      "nationalPhoneNumber": null,
+      "nationalPhoneNumber": "(317) 438-5728",
       "websiteURI": "https://www.tinkercoffee.com/cafe"
     },
     "Borage": {
@@ -378,7 +378,7 @@
     },
     "The Coffee Haus": {
       "rating": 4.8,
-      "userRatingCount": 86,
+      "userRatingCount": 87,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -453,15 +453,15 @@
     },
     "NUTOPIA": {
       "rating": 4.9,
-      "userRatingCount": 114,
+      "userRatingCount": 115,
       "weekdayDescriptions": [
-        "Monday: 10:00 AM – 11:00 PM",
-        "Tuesday: 10:00 AM – 11:00 PM",
-        "Wednesday: 10:00 AM – 11:00 PM",
-        "Thursday: 10:00 AM – 11:00 PM",
-        "Friday: 10:00 AM – 1:00 AM",
-        "Saturday: 10:00 AM – 1:00 AM",
-        "Sunday: 10:00 AM – 11:00 PM"
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
       ],
       "nationalPhoneNumber": "(317) 288-4468",
       "websiteURI": null
@@ -520,7 +520,7 @@
     },
     "Gaia Coffee": {
       "rating": 4.6,
-      "userRatingCount": 228,
+      "userRatingCount": 229,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -565,7 +565,7 @@
     },
     "Mariam Coffee - Indy": {
       "rating": 4.5,
-      "userRatingCount": 156,
+      "userRatingCount": 157,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 849,
+      "userRatingCount": 850,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -655,7 +655,7 @@
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
-      "userRatingCount": 116,
+      "userRatingCount": 117,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 6:00 PM",
         "Tuesday: 6:00 AM – 6:00 PM",
@@ -669,8 +669,8 @@
       "websiteURI": "https://www.tinkercoffee.com/pages/locations"
     },
     "NEVERHOME COFFEE": {
-      "rating": 4.7,
-      "userRatingCount": 74,
+      "rating": 4.8,
+      "userRatingCount": 95,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -864,11 +864,19 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.8,
-      "userRatingCount": 31,
-      "weekdayDescriptions": [],
-      "nationalPhoneNumber": "(317) 388-5676",
-      "websiteURI": "https://illuminecoffee.com/"
+      "rating": 4.7,
+      "userRatingCount": 299,
+      "weekdayDescriptions": [
+        "Monday: 8:30 AM – 8:30 PM",
+        "Tuesday: 8:30 AM – 8:30 PM",
+        "Wednesday: 8:30 AM – 8:30 PM",
+        "Thursday: 8:30 AM – 8:30 PM",
+        "Friday: 8:30 AM – 8:30 PM",
+        "Saturday: 8:30 AM – 8:30 PM",
+        "Sunday: 8:30 AM – 8:30 PM"
+      ],
+      "nationalPhoneNumber": "(463) 202-2117",
+      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -932,7 +940,7 @@
     },
     "Hanger Coffee": {
       "rating": 4.9,
-      "userRatingCount": 5088,
+      "userRatingCount": 5087,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -947,7 +955,7 @@
     },
     "Recess": {
       "rating": 4.6,
-      "userRatingCount": 114,
+      "userRatingCount": 115,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 5:00 PM",
         "Tuesday: Closed",
