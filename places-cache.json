@@ -1,9 +1,9 @@
 {
-  "cached_at": "2026-12-07T17:57:48.731Z",
+  "cached_at": "2026-12-08T17:29:02.439Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
-      "userRatingCount": 715,
+      "userRatingCount": 716,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3370,
+      "userRatingCount": 3371,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -78,7 +78,7 @@
     },
     "Mocha House": {
       "rating": 4.7,
-      "userRatingCount": 253,
+      "userRatingCount": 255,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
         "Tuesday: 6:00 AM – 10:00 PM",
@@ -363,7 +363,7 @@
     },
     "Borage": {
       "rating": 4.5,
-      "userRatingCount": 560,
+      "userRatingCount": 561,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 7:00 AM – 2:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1501,
+      "userRatingCount": 1503,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -407,8 +407,8 @@
       "websiteURI": "https://yafagoldencoffeeusa.com/"
     },
     "Blue Mind Coffee": {
-      "rating": 4.9,
-      "userRatingCount": 274,
+      "rating": 4.8,
+      "userRatingCount": 273,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 476,
+      "userRatingCount": 477,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -438,7 +438,7 @@
     },
     "Bovaconti Coffee - Carmel": {
       "rating": 4.7,
-      "userRatingCount": 215,
+      "userRatingCount": 217,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -453,7 +453,7 @@
     },
     "NUTOPIA": {
       "rating": 4.9,
-      "userRatingCount": 115,
+      "userRatingCount": 116,
       "weekdayDescriptions": [
         "Monday: 10:00 AM – 10:00 PM",
         "Tuesday: 10:00 AM – 10:00 PM",
@@ -468,7 +468,7 @@
     },
     "Parlor Public House": {
       "rating": 4.5,
-      "userRatingCount": 644,
+      "userRatingCount": 645,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 5:00 PM",
         "Tuesday: 8:00 AM – 5:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 850,
+      "userRatingCount": 851,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -670,7 +670,7 @@
     },
     "NEVERHOME COFFEE": {
       "rating": 4.8,
-      "userRatingCount": 95,
+      "userRatingCount": 96,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -729,8 +729,8 @@
       "websiteURI": "https://thecyrusplaceeventcenter.com/"
     },
     "The Selene by Ova": {
-      "rating": 4.3,
-      "userRatingCount": 33,
+      "rating": 4.2,
+      "userRatingCount": 34,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 9:00 AM – 1:00 PM",
@@ -850,7 +850,7 @@
     },
     "Indie Coffee Roasters - Downtown Carmel": {
       "rating": 4.7,
-      "userRatingCount": 435,
+      "userRatingCount": 436,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -880,7 +880,7 @@
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
-      "userRatingCount": 210,
+      "userRatingCount": 211,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
