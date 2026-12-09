@@ -1,9 +1,9 @@
 {
-  "cached_at": "2026-12-08T17:29:02.439Z",
+  "cached_at": "2026-12-09T19:44:49.603Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
-      "userRatingCount": 716,
+      "userRatingCount": 717,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -33,7 +33,7 @@
     },
     "Claypot Coffee House": {
       "rating": 4.8,
-      "userRatingCount": 500,
+      "userRatingCount": 501,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 7:00 PM",
         "Tuesday: 8:00 AM – 7:00 PM",
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3371,
+      "userRatingCount": 3372,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -78,7 +78,7 @@
     },
     "Mocha House": {
       "rating": 4.7,
-      "userRatingCount": 255,
+      "userRatingCount": 257,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
         "Tuesday: 6:00 AM – 10:00 PM",
@@ -198,7 +198,7 @@
     },
     "Provider Café": {
       "rating": 4.6,
-      "userRatingCount": 688,
+      "userRatingCount": 689,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -273,7 +273,7 @@
     },
     "Blue Collar Coffee Co.": {
       "rating": 4.2,
-      "userRatingCount": 175,
+      "userRatingCount": 176,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 5:00 PM",
         "Tuesday: 6:00 AM – 5:00 PM",
@@ -333,7 +333,7 @@
     },
     "Good Vibes Cafe Indy": {
       "rating": 4.7,
-      "userRatingCount": 299,
+      "userRatingCount": 300,
       "weekdayDescriptions": [
         "Monday: 8:30 AM – 8:30 PM",
         "Tuesday: 8:30 AM – 8:30 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1503,
+      "userRatingCount": 1505,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 477,
+      "userRatingCount": 476,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -596,15 +596,7 @@
     "Eli Coffee Co": {
       "rating": 5,
       "userRatingCount": 22,
-      "weekdayDescriptions": [
-        "Monday: Closed",
-        "Tuesday: 7:00 AM – 12:00 PM",
-        "Wednesday: 7:00 AM – 12:00 PM",
-        "Thursday: 7:00 AM – 12:00 PM",
-        "Friday: 7:00 AM – 12:00 PM",
-        "Saturday: 8:00 AM – 12:00 PM",
-        "Sunday: Closed"
-      ],
+      "weekdayDescriptions": [],
       "nationalPhoneNumber": null,
       "websiteURI": "http://elicoffeeco.com/"
     },
@@ -625,7 +617,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 851,
+      "userRatingCount": 853,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -655,7 +647,7 @@
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
-      "userRatingCount": 117,
+      "userRatingCount": 118,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 6:00 PM",
         "Tuesday: 6:00 AM – 6:00 PM",
@@ -729,7 +721,7 @@
       "websiteURI": "https://thecyrusplaceeventcenter.com/"
     },
     "The Selene by Ova": {
-      "rating": 4.2,
+      "rating": 4.3,
       "userRatingCount": 34,
       "weekdayDescriptions": [
         "Monday: Closed",
@@ -745,7 +737,7 @@
     },
     "Cafe Patachou - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 196,
+      "userRatingCount": 197,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -835,7 +827,7 @@
     },
     "Coat Check Coffee": {
       "rating": 4.7,
-      "userRatingCount": 1044,
+      "userRatingCount": 1045,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -850,7 +842,7 @@
     },
     "Indie Coffee Roasters - Downtown Carmel": {
       "rating": 4.7,
-      "userRatingCount": 436,
+      "userRatingCount": 437,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -865,7 +857,7 @@
     },
     "Illumine Coffee – Downtown": {
       "rating": 4.7,
-      "userRatingCount": 299,
+      "userRatingCount": 300,
       "weekdayDescriptions": [
         "Monday: 8:30 AM – 8:30 PM",
         "Tuesday: 8:30 AM – 8:30 PM",
