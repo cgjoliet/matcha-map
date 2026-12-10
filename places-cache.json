@@ -1,9 +1,9 @@
 {
-  "cached_at": "2026-12-09T19:44:49.603Z",
+  "cached_at": "2026-12-10T21:40:31.239Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
-      "userRatingCount": 717,
+      "userRatingCount": 718,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3372,
+      "userRatingCount": 3373,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -63,12 +63,12 @@
     },
     "The Spice & Tea Exchange": {
       "rating": 4.9,
-      "userRatingCount": 60,
+      "userRatingCount": 61,
       "weekdayDescriptions": [
-        "Monday: 10:00 AM – 5:00 PM",
+        "Monday: 10:00 AM – 6:00 PM",
         "Tuesday: 10:00 AM – 6:00 PM",
         "Wednesday: 10:00 AM – 6:00 PM",
-        "Thursday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 5:00 PM",
         "Friday: 10:00 AM – 6:00 PM",
         "Saturday: 10:00 AM – 7:00 PM",
         "Sunday: 11:00 AM – 5:00 PM"
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 476,
+      "userRatingCount": 477,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -464,7 +464,7 @@
         "Sunday: 10:00 AM – 10:00 PM"
       ],
       "nationalPhoneNumber": "(317) 288-4468",
-      "websiteURI": null
+      "websiteURI": "https://www.instagram.com/nutopiaus/"
     },
     "Parlor Public House": {
       "rating": 4.5,
@@ -498,7 +498,7 @@
     },
     "Rivet Coffee - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 143,
+      "userRatingCount": 144,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -617,7 +617,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 853,
+      "userRatingCount": 854,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -647,7 +647,7 @@
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
-      "userRatingCount": 118,
+      "userRatingCount": 120,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 6:00 PM",
         "Tuesday: 6:00 AM – 6:00 PM",
@@ -707,7 +707,7 @@
     },
     "Red Door Cafe": {
       "rating": 4.9,
-      "userRatingCount": 133,
+      "userRatingCount": 134,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 4:00 PM",
         "Tuesday: 8:00 AM – 4:00 PM",
@@ -737,7 +737,7 @@
     },
     "Cafe Patachou - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 197,
+      "userRatingCount": 198,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -751,23 +751,23 @@
       "websiteURI": "https://www.cafepatachou.com/"
     },
     "Command Coffee - Indy": {
-      "rating": 4.4,
-      "userRatingCount": 130,
+      "rating": 4.3,
+      "userRatingCount": 685,
       "weekdayDescriptions": [
-        "Monday: 6:00 AM – 4:00 PM",
-        "Tuesday: 6:00 AM – 4:00 PM",
-        "Wednesday: 6:00 AM – 4:00 PM",
-        "Thursday: 6:00 AM – 4:00 PM",
-        "Friday: 6:00 AM – 5:00 PM",
-        "Saturday: 6:00 AM – 5:00 PM",
-        "Sunday: 6:00 AM – 5:00 PM"
+        "Monday: 6:00 AM – 6:00 PM",
+        "Tuesday: 6:00 AM – 6:00 PM",
+        "Wednesday: 6:00 AM – 6:00 PM",
+        "Thursday: 6:00 AM – 6:00 PM",
+        "Friday: 6:00 AM – 6:00 PM",
+        "Saturday: 6:00 AM – 6:00 PM",
+        "Sunday: 6:00 AM – 6:00 PM"
       ],
       "nationalPhoneNumber": null,
-      "websiteURI": "https://commandcoffee.com/pages/monument-circle-coffee-shop"
+      "websiteURI": "https://commandcoffee.com/pages/fall-creek-coffee-shop"
     },
     "Milk & Honey Coffeehouse": {
       "rating": 4.6,
-      "userRatingCount": 195,
+      "userRatingCount": 196,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 3:00 PM",
         "Tuesday: 6:00 AM – 3:00 PM",
@@ -856,23 +856,15 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.7,
-      "userRatingCount": 300,
-      "weekdayDescriptions": [
-        "Monday: 8:30 AM – 8:30 PM",
-        "Tuesday: 8:30 AM – 8:30 PM",
-        "Wednesday: 8:30 AM – 8:30 PM",
-        "Thursday: 8:30 AM – 8:30 PM",
-        "Friday: 8:30 AM – 8:30 PM",
-        "Saturday: 8:30 AM – 8:30 PM",
-        "Sunday: 8:30 AM – 8:30 PM"
-      ],
-      "nationalPhoneNumber": "(463) 202-2117",
-      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
+      "rating": 4.8,
+      "userRatingCount": 31,
+      "weekdayDescriptions": [],
+      "nationalPhoneNumber": "(317) 388-5676",
+      "websiteURI": "https://illuminecoffee.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
-      "userRatingCount": 211,
+      "userRatingCount": 212,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
