@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-12T21:20:00.997Z",
+  "cached_at": "2026-12-13T20:40:05.420Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -242,8 +242,8 @@
       "websiteURI": "https://prufrock-coffee.com/"
     },
     "Tinker Coffee on Market": {
-      "rating": 4.6,
-      "userRatingCount": 118,
+      "rating": 4.5,
+      "userRatingCount": 119,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 4:00 PM",
         "Tuesday: 6:00 AM – 4:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1506,
+      "userRatingCount": 1509,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 481,
+      "userRatingCount": 482,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -519,19 +519,19 @@
       "websiteURI": "https://cafenoricha.com/"
     },
     "Gaia Coffee": {
-      "rating": 4.6,
-      "userRatingCount": 229,
+      "rating": 5,
+      "userRatingCount": 1477,
       "weekdayDescriptions": [
-        "Monday: 7:00 AM – 4:00 PM",
-        "Tuesday: 7:00 AM – 4:00 PM",
-        "Wednesday: 7:00 AM – 4:00 PM",
-        "Thursday: 7:00 AM – 4:00 PM",
-        "Friday: 7:00 AM – 5:00 PM",
-        "Saturday: 8:00 AM – 5:00 PM",
-        "Sunday: 8:00 AM – 5:00 PM"
+        "Monday: 9:30 AM – 8:00 PM",
+        "Tuesday: 9:30 AM – 8:00 PM",
+        "Wednesday: 9:30 AM – 8:00 PM",
+        "Thursday: 9:30 AM – 8:00 PM",
+        "Friday: 9:30 AM – 9:00 PM",
+        "Saturday: 9:30 AM – 9:00 PM",
+        "Sunday: 10:30 AM – 6:00 PM"
       ],
-      "nationalPhoneNumber": "(317) 756-9995",
-      "websiteURI": "https://gaia-cafe-prod.gaiacafeandbotanicals.workers.dev/"
+      "nationalPhoneNumber": "(503) 348-5131",
+      "websiteURI": null
     },
     "Ascend Coffee": {
       "rating": 4.8,
@@ -580,7 +580,7 @@
     },
     "Indie Coffee Roasters - Noblesville": {
       "rating": 4.7,
-      "userRatingCount": 77,
+      "userRatingCount": 78,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 861,
+      "userRatingCount": 865,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -640,7 +640,7 @@
     },
     "Indie Coffee Roasters - Carmel Smoky Row": {
       "rating": 4.7,
-      "userRatingCount": 120,
+      "userRatingCount": 437,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -650,12 +650,12 @@
         "Saturday: 7:00 AM – 5:00 PM",
         "Sunday: 9:00 AM – 3:00 PM"
       ],
-      "nationalPhoneNumber": "(317) 795-0201",
-      "websiteURI": "https://www.indiecoffeeroasters.com/"
+      "nationalPhoneNumber": "(317) 993-3443",
+      "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
-      "userRatingCount": 120,
+      "userRatingCount": 122,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 6:00 PM",
         "Tuesday: 6:00 AM – 6:00 PM",
@@ -759,19 +759,19 @@
       "websiteURI": "https://www.cafepatachou.com/"
     },
     "Command Coffee - Indy": {
-      "rating": 4.3,
-      "userRatingCount": 685,
+      "rating": 4.4,
+      "userRatingCount": 130,
       "weekdayDescriptions": [
-        "Monday: 6:00 AM – 6:00 PM",
-        "Tuesday: 6:00 AM – 6:00 PM",
-        "Wednesday: 6:00 AM – 6:00 PM",
-        "Thursday: 6:00 AM – 6:00 PM",
-        "Friday: 6:00 AM – 6:00 PM",
-        "Saturday: 6:00 AM – 6:00 PM",
-        "Sunday: 6:00 AM – 6:00 PM"
+        "Monday: 6:00 AM – 4:00 PM",
+        "Tuesday: 6:00 AM – 4:00 PM",
+        "Wednesday: 6:00 AM – 4:00 PM",
+        "Thursday: 6:00 AM – 4:00 PM",
+        "Friday: 6:00 AM – 5:00 PM",
+        "Saturday: 6:00 AM – 5:00 PM",
+        "Sunday: 6:00 AM – 5:00 PM"
       ],
       "nationalPhoneNumber": null,
-      "websiteURI": "https://commandcoffee.com/pages/fall-creek-coffee-shop"
+      "websiteURI": "https://commandcoffee.com/pages/monument-circle-coffee-shop"
     },
     "Milk & Honey Coffeehouse": {
       "rating": 4.6,
@@ -864,19 +864,11 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.6,
-      "userRatingCount": 692,
-      "weekdayDescriptions": [
-        "Monday: 6:00 AM – 6:00 PM",
-        "Tuesday: 6:00 AM – 6:00 PM",
-        "Wednesday: 6:00 AM – 6:00 PM",
-        "Thursday: 6:00 AM – 6:00 PM",
-        "Friday: 6:00 AM – 6:00 PM",
-        "Saturday: 6:00 AM – 6:00 PM",
-        "Sunday: 8:00 AM – 2:00 PM"
-      ],
-      "nationalPhoneNumber": "(317) 737-2020",
-      "websiteURI": "http://www.kaffeinecoffeecompany.com/"
+      "rating": 4.8,
+      "userRatingCount": 31,
+      "weekdayDescriptions": [],
+      "nationalPhoneNumber": "(317) 388-5676",
+      "websiteURI": "https://illuminecoffee.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -910,7 +902,7 @@
     },
     "Gold Leaf Indy": {
       "rating": 4.8,
-      "userRatingCount": 487,
+      "userRatingCount": 488,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 9:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -940,7 +932,7 @@
     },
     "Hanger Coffee": {
       "rating": 4.9,
-      "userRatingCount": 5088,
+      "userRatingCount": 5086,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
