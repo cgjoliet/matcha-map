@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-16T01:46:10.899Z",
+  "cached_at": "2026-12-16T16:30:53.521Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -318,7 +318,7 @@
     },
     "1656 Club": {
       "rating": 4.6,
-      "userRatingCount": 75,
+      "userRatingCount": 76,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -596,15 +596,7 @@
     "Eli Coffee Co": {
       "rating": 5,
       "userRatingCount": 22,
-      "weekdayDescriptions": [
-        "Monday: Closed",
-        "Tuesday: 7:00 AM – 12:00 PM",
-        "Wednesday: 7:00 AM – 12:00 PM",
-        "Thursday: 7:00 AM – 12:00 PM",
-        "Friday: 7:00 AM – 12:00 PM",
-        "Saturday: 8:00 AM – 12:00 PM",
-        "Sunday: Closed"
-      ],
+      "weekdayDescriptions": [],
       "nationalPhoneNumber": null,
       "websiteURI": "http://elicoffeeco.com/"
     },
@@ -640,7 +632,7 @@
     },
     "Indie Coffee Roasters - Carmel Smoky Row": {
       "rating": 4.7,
-      "userRatingCount": 120,
+      "userRatingCount": 437,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -650,8 +642,8 @@
         "Saturday: 7:00 AM – 5:00 PM",
         "Sunday: 9:00 AM – 3:00 PM"
       ],
-      "nationalPhoneNumber": "(317) 795-0201",
-      "websiteURI": "https://www.indiecoffeeroasters.com/"
+      "nationalPhoneNumber": "(317) 993-3443",
+      "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
@@ -775,7 +767,7 @@
     },
     "Milk & Honey Coffeehouse": {
       "rating": 4.6,
-      "userRatingCount": 197,
+      "userRatingCount": 198,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 3:00 PM",
         "Tuesday: 6:00 AM – 3:00 PM",
@@ -864,11 +856,19 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.8,
-      "userRatingCount": 31,
-      "weekdayDescriptions": [],
-      "nationalPhoneNumber": "(317) 388-5676",
-      "websiteURI": "https://illuminecoffee.com/"
+      "rating": 4.6,
+      "userRatingCount": 693,
+      "weekdayDescriptions": [
+        "Monday: 6:00 AM – 6:00 PM",
+        "Tuesday: 6:00 AM – 6:00 PM",
+        "Wednesday: 6:00 AM – 6:00 PM",
+        "Thursday: 6:00 AM – 6:00 PM",
+        "Friday: 6:00 AM – 6:00 PM",
+        "Saturday: 6:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 2:00 PM"
+      ],
+      "nationalPhoneNumber": "(317) 737-2020",
+      "websiteURI": "http://www.kaffeinecoffeecompany.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -932,7 +932,7 @@
     },
     "Hanger Coffee": {
       "rating": 4.9,
-      "userRatingCount": 5085,
+      "userRatingCount": 5086,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
