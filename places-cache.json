@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-23T12:55:02.688Z",
+  "cached_at": "2026-12-24T12:59:20.615Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -78,7 +78,7 @@
     },
     "Mocha House": {
       "rating": 4.7,
-      "userRatingCount": 260,
+      "userRatingCount": 261,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
         "Tuesday: 6:00 AM – 10:00 PM",
@@ -93,7 +93,7 @@
     },
     "Cafe Patachou - The Stutz": {
       "rating": 4.6,
-      "userRatingCount": 256,
+      "userRatingCount": 257,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -138,7 +138,7 @@
     },
     "Prufrock Coffee Company - Carmel": {
       "rating": 4.5,
-      "userRatingCount": 166,
+      "userRatingCount": 167,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 6:00 PM",
         "Tuesday: 7:00 AM – 6:00 PM",
@@ -183,7 +183,7 @@
     },
     "Cafe Patachou - Keystone": {
       "rating": 4.6,
-      "userRatingCount": 969,
+      "userRatingCount": 971,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 488,
+      "userRatingCount": 489,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -498,7 +498,7 @@
     },
     "Rivet Coffee - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 144,
+      "userRatingCount": 145,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 877,
+      "userRatingCount": 880,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -745,7 +745,7 @@
     },
     "Cafe Patachou - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 198,
+      "userRatingCount": 199,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -759,19 +759,19 @@
       "websiteURI": "https://www.cafepatachou.com/"
     },
     "Command Coffee - Indy": {
-      "rating": 4.4,
-      "userRatingCount": 131,
+      "rating": 4.3,
+      "userRatingCount": 687,
       "weekdayDescriptions": [
-        "Monday: 6:00 AM – 4:00 PM",
-        "Tuesday: 6:00 AM – 4:00 PM",
-        "Wednesday: 6:00 AM – 4:00 PM",
-        "Thursday: 6:00 AM – 4:00 PM",
-        "Friday: 6:00 AM – 5:00 PM",
-        "Saturday: 6:00 AM – 5:00 PM",
-        "Sunday: 6:00 AM – 5:00 PM"
+        "Monday: 6:00 AM – 6:00 PM",
+        "Tuesday: 6:00 AM – 6:00 PM",
+        "Wednesday: 6:00 AM – 6:00 PM",
+        "Thursday: 6:00 AM – 6:00 PM",
+        "Friday: 6:00 AM – 6:00 PM",
+        "Saturday: 6:00 AM – 6:00 PM",
+        "Sunday: 6:00 AM – 6:00 PM"
       ],
       "nationalPhoneNumber": null,
-      "websiteURI": "https://commandcoffee.com/pages/monument-circle-coffee-shop"
+      "websiteURI": "https://commandcoffee.com/pages/fall-creek-coffee-shop"
     },
     "Milk & Honey Coffeehouse": {
       "rating": 4.6,
