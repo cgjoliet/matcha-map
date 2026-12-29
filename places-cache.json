@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-28T15:12:00.241Z",
+  "cached_at": "2026-12-29T14:17:22.518Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3382,
+      "userRatingCount": 3383,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -138,7 +138,7 @@
     },
     "Prufrock Coffee Company - Carmel": {
       "rating": 4.5,
-      "userRatingCount": 168,
+      "userRatingCount": 169,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 6:00 PM",
         "Tuesday: 7:00 AM – 6:00 PM",
@@ -153,7 +153,7 @@
     },
     "Black House Café": {
       "rating": 4.6,
-      "userRatingCount": 394,
+      "userRatingCount": 395,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 5:00 PM",
         "Tuesday: 8:00 AM – 5:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1522,
+      "userRatingCount": 1521,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -408,7 +408,7 @@
     },
     "Blue Mind Coffee": {
       "rating": 4.8,
-      "userRatingCount": 276,
+      "userRatingCount": 277,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -498,7 +498,7 @@
     },
     "Rivet Coffee - Zionsville": {
       "rating": 4.5,
-      "userRatingCount": 145,
+      "userRatingCount": 146,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 893,
+      "userRatingCount": 895,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -640,7 +640,7 @@
     },
     "Indie Coffee Roasters - Carmel Smoky Row": {
       "rating": 4.7,
-      "userRatingCount": 120,
+      "userRatingCount": 121,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -655,7 +655,7 @@
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
-      "userRatingCount": 129,
+      "userRatingCount": 130,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 6:00 PM",
         "Tuesday: 6:00 AM – 6:00 PM",
@@ -835,7 +835,7 @@
     },
     "Coat Check Coffee": {
       "rating": 4.7,
-      "userRatingCount": 1047,
+      "userRatingCount": 1048,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -864,11 +864,19 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.8,
-      "userRatingCount": 31,
-      "weekdayDescriptions": [],
-      "nationalPhoneNumber": "(317) 388-5676",
-      "websiteURI": "https://illuminecoffee.com/"
+      "rating": 4.7,
+      "userRatingCount": 304,
+      "weekdayDescriptions": [
+        "Monday: 8:30 AM – 8:30 PM",
+        "Tuesday: 8:30 AM – 8:30 PM",
+        "Wednesday: 8:30 AM – 8:30 PM",
+        "Thursday: 8:30 AM – 8:30 PM",
+        "Friday: 8:30 AM – 8:30 PM",
+        "Saturday: 8:30 AM – 8:30 PM",
+        "Sunday: 8:30 AM – 8:30 PM"
+      ],
+      "nationalPhoneNumber": "(463) 202-2117",
+      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
