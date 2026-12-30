@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-29T14:17:22.518Z",
+  "cached_at": "2026-12-30T13:27:09.138Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -33,7 +33,7 @@
     },
     "Claypot Coffee House": {
       "rating": 4.8,
-      "userRatingCount": 503,
+      "userRatingCount": 504,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 7:00 PM",
         "Tuesday: 8:00 AM – 7:00 PM",
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3383,
+      "userRatingCount": 3384,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -107,8 +107,8 @@
       "websiteURI": "https://www.cafepatachou.com/"
     },
     "MOTW Coffee and Pastries - Carmel": {
-      "rating": 4.6,
-      "userRatingCount": 440,
+      "rating": 4.5,
+      "userRatingCount": 441,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -213,7 +213,7 @@
     },
     "Leviathan Bakehouse": {
       "rating": 4.7,
-      "userRatingCount": 716,
+      "userRatingCount": 717,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -273,7 +273,7 @@
     },
     "Blue Collar Coffee Co.": {
       "rating": 4.2,
-      "userRatingCount": 175,
+      "userRatingCount": 176,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 5:00 PM",
         "Tuesday: 6:00 AM – 5:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1521,
+      "userRatingCount": 1522,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 495,
+      "userRatingCount": 500,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -453,7 +453,7 @@
     },
     "NUTOPIA": {
       "rating": 4.9,
-      "userRatingCount": 120,
+      "userRatingCount": 122,
       "weekdayDescriptions": [
         "Monday: 10:00 AM – 10:00 PM",
         "Tuesday: 10:00 AM – 10:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 895,
+      "userRatingCount": 899,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -864,19 +864,19 @@
       "websiteURI": "http://www.indiecoffeeroasters.com/"
     },
     "Illumine Coffee – Downtown": {
-      "rating": 4.7,
-      "userRatingCount": 304,
+      "rating": 4.9,
+      "userRatingCount": 818,
       "weekdayDescriptions": [
-        "Monday: 8:30 AM – 8:30 PM",
-        "Tuesday: 8:30 AM – 8:30 PM",
-        "Wednesday: 8:30 AM – 8:30 PM",
-        "Thursday: 8:30 AM – 8:30 PM",
-        "Friday: 8:30 AM – 8:30 PM",
-        "Saturday: 8:30 AM – 8:30 PM",
-        "Sunday: 8:30 AM – 8:30 PM"
+        "Monday: 8:00 AM – 4:00 PM",
+        "Tuesday: 8:00 AM – 4:00 PM",
+        "Wednesday: 8:00 AM – 4:00 PM",
+        "Thursday: 8:00 AM – 4:00 PM",
+        "Friday: 8:00 AM – 4:00 PM",
+        "Saturday: 8:00 AM – 4:00 PM",
+        "Sunday: 8:00 AM – 4:00 PM"
       ],
-      "nationalPhoneNumber": "(463) 202-2117",
-      "websiteURI": "https://cash.app/order/$goodvibescafeindy"
+      "nationalPhoneNumber": "(317) 377-4812",
+      "websiteURI": "http://www.chroniccoffeeindy.com/"
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
@@ -896,15 +896,7 @@
     "MOTW Coffee and Pastries - Fishers": {
       "rating": 4.8,
       "userRatingCount": 548,
-      "weekdayDescriptions": [
-        "Monday: 7:00 AM – 1:00 PM",
-        "Tuesday: 7:00 AM – 1:00 PM",
-        "Wednesday: 7:00 AM – 1:00 PM",
-        "Thursday: 7:00 AM – 1:00 PM",
-        "Friday: 7:00 AM – 3:00 PM",
-        "Saturday: 9:00 AM – 3:00 PM",
-        "Sunday: 9:00 AM – 3:00 PM"
-      ],
+      "weekdayDescriptions": [],
       "nationalPhoneNumber": "(317) 588-9031",
       "websiteURI": "https://motw.coffee/"
     },
