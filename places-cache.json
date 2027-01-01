@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-31T13:42:54.549Z",
+  "cached_at": "2027-01-01T14:14:24.264Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -48,7 +48,7 @@
     },
     "Cafe Patachou - Downtown": {
       "rating": 4.6,
-      "userRatingCount": 3385,
+      "userRatingCount": 3387,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -78,7 +78,7 @@
     },
     "Mocha House": {
       "rating": 4.7,
-      "userRatingCount": 264,
+      "userRatingCount": 265,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
         "Tuesday: 6:00 AM – 10:00 PM",
@@ -93,7 +93,7 @@
     },
     "Cafe Patachou - The Stutz": {
       "rating": 4.6,
-      "userRatingCount": 260,
+      "userRatingCount": 261,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1524,
+      "userRatingCount": 1525,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -408,7 +408,7 @@
     },
     "Blue Mind Coffee": {
       "rating": 4.8,
-      "userRatingCount": 277,
+      "userRatingCount": 278,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -438,7 +438,7 @@
     },
     "Bovaconti Coffee - Carmel": {
       "rating": 4.7,
-      "userRatingCount": 218,
+      "userRatingCount": 219,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 7:00 PM",
         "Tuesday: 7:00 AM – 7:00 PM",
@@ -552,13 +552,13 @@
       "rating": 4.5,
       "userRatingCount": 402,
       "weekdayDescriptions": [
-        "Monday: 5:00 AM – 9:00 PM",
-        "Tuesday: 5:00 AM – 9:00 PM",
-        "Wednesday: 5:00 AM – 9:00 PM",
-        "Thursday: 5:00 AM – 9:00 PM",
-        "Friday: 5:00 AM – 9:00 PM",
-        "Saturday: 5:00 AM – 9:00 PM",
-        "Sunday: 5:00 AM – 9:00 PM"
+        "Monday: 5:00 AM – 8:00 PM",
+        "Tuesday: 5:00 AM – 8:00 PM",
+        "Wednesday: 5:00 AM – 8:00 PM",
+        "Thursday: 5:00 AM – 8:00 PM",
+        "Friday: 5:00 AM – 8:00 PM",
+        "Saturday: 5:00 AM – 8:00 PM",
+        "Sunday: 5:00 AM – 8:00 PM"
       ],
       "nationalPhoneNumber": "(317) 384-1362",
       "websiteURI": "https://thehumanbean.com/location/the-human-bean-5405-n-keystone-ave-indianapolis-in/"
@@ -640,7 +640,7 @@
     },
     "Indie Coffee Roasters - Carmel Smoky Row": {
       "rating": 4.7,
-      "userRatingCount": 440,
+      "userRatingCount": 121,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -650,12 +650,12 @@
         "Saturday: 7:00 AM – 5:00 PM",
         "Sunday: 9:00 AM – 3:00 PM"
       ],
-      "nationalPhoneNumber": "(317) 993-3443",
-      "websiteURI": "http://www.indiecoffeeroasters.com/"
+      "nationalPhoneNumber": "(317) 795-0201",
+      "websiteURI": "https://www.indiecoffeeroasters.com/"
     },
     "Tinker Coffee – The Firehouse": {
       "rating": 4.7,
-      "userRatingCount": 130,
+      "userRatingCount": 131,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 6:00 PM",
         "Tuesday: 6:00 AM – 6:00 PM",
@@ -670,7 +670,7 @@
     },
     "NEVERHOME COFFEE": {
       "rating": 4.8,
-      "userRatingCount": 96,
+      "userRatingCount": 95,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -715,7 +715,7 @@
     },
     "Red Door Cafe": {
       "rating": 4.9,
-      "userRatingCount": 136,
+      "userRatingCount": 137,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 4:00 PM",
         "Tuesday: 8:00 AM – 4:00 PM",
@@ -820,7 +820,7 @@
     },
     "Illumine Coffee – Nora": {
       "rating": 4.9,
-      "userRatingCount": 178,
+      "userRatingCount": 179,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 5:00 PM",
         "Tuesday: 7:00 AM – 5:00 PM",
@@ -872,7 +872,7 @@
     },
     "Cafe Patachou - Fishers": {
       "rating": 4.4,
-      "userRatingCount": 214,
+      "userRatingCount": 216,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
