@@ -1,5 +1,5 @@
 {
-  "cached_at": "2027-01-01T14:14:24.264Z",
+  "cached_at": "2027-01-02T12:50:26.979Z",
   "spots": {
     "MOTW Coffee and Pastries - W 38th": {
       "rating": 4.7,
@@ -65,11 +65,11 @@
       "rating": 4.9,
       "userRatingCount": 63,
       "weekdayDescriptions": [
-        "Monday: 10:00 AM – 6:00 PM",
-        "Tuesday: 10:00 AM – 6:00 PM",
-        "Wednesday: 10:00 AM – 6:00 PM",
-        "Thursday: 10:00 AM – 3:00 PM",
-        "Friday: 10:00 AM – 6:00 PM",
+        "Monday: 10:00 AM – 5:00 PM",
+        "Tuesday: 10:00 AM – 5:00 PM",
+        "Wednesday: 10:00 AM – 5:00 PM",
+        "Thursday: 10:00 AM – 5:00 PM",
+        "Friday: 10:00 AM – 5:00 PM",
         "Saturday: 10:00 AM – 6:00 PM",
         "Sunday: 11:00 AM – 5:00 PM"
       ],
@@ -78,7 +78,7 @@
     },
     "Mocha House": {
       "rating": 4.7,
-      "userRatingCount": 265,
+      "userRatingCount": 267,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 10:00 PM",
         "Tuesday: 6:00 AM – 10:00 PM",
@@ -108,7 +108,7 @@
     },
     "MOTW Coffee and Pastries - Carmel": {
       "rating": 4.5,
-      "userRatingCount": 441,
+      "userRatingCount": 442,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -123,7 +123,7 @@
     },
     "Mansion Society": {
       "rating": 4.6,
-      "userRatingCount": 289,
+      "userRatingCount": 291,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -183,7 +183,7 @@
     },
     "Cafe Patachou - Keystone": {
       "rating": 4.6,
-      "userRatingCount": 972,
+      "userRatingCount": 973,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -228,7 +228,7 @@
     },
     "Prufrock Coffee Company - Indy": {
       "rating": 4.5,
-      "userRatingCount": 440,
+      "userRatingCount": 441,
       "weekdayDescriptions": [
         "Monday: 6:30 AM – 6:00 PM",
         "Tuesday: 6:30 AM – 6:00 PM",
@@ -303,7 +303,7 @@
     },
     "Cafe Patachou - Clay Terrace": {
       "rating": 4.5,
-      "userRatingCount": 565,
+      "userRatingCount": 567,
       "weekdayDescriptions": [
         "Monday: 8:00 AM – 3:00 PM",
         "Tuesday: 8:00 AM – 3:00 PM",
@@ -333,7 +333,7 @@
     },
     "Good Vibes Cafe Indy": {
       "rating": 4.7,
-      "userRatingCount": 304,
+      "userRatingCount": 305,
       "weekdayDescriptions": [
         "Monday: 8:30 AM – 8:30 PM",
         "Tuesday: 8:30 AM – 8:30 PM",
@@ -393,7 +393,7 @@
     },
     "Yafa's Golden Coffee": {
       "rating": 4.8,
-      "userRatingCount": 1525,
+      "userRatingCount": 1526,
       "weekdayDescriptions": [
         "Monday: 6:00 AM – 11:00 PM",
         "Tuesday: 6:00 AM – 11:00 PM",
@@ -423,7 +423,7 @@
     },
     "Niyyah Coffee - Indy": {
       "rating": 5,
-      "userRatingCount": 505,
+      "userRatingCount": 508,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 8:00 PM",
         "Tuesday: 7:00 AM – 8:00 PM",
@@ -453,7 +453,7 @@
     },
     "NUTOPIA": {
       "rating": 4.9,
-      "userRatingCount": 122,
+      "userRatingCount": 123,
       "weekdayDescriptions": [
         "Monday: 10:00 AM – 10:00 PM",
         "Tuesday: 10:00 AM – 10:00 PM",
@@ -520,7 +520,7 @@
     },
     "Gaia Coffee": {
       "rating": 4.6,
-      "userRatingCount": 231,
+      "userRatingCount": 230,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -610,7 +610,7 @@
     },
     "Cafe Patachou - Broad Ripple": {
       "rating": 4.6,
-      "userRatingCount": 1165,
+      "userRatingCount": 1166,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
@@ -625,7 +625,7 @@
     },
     "Sidedoor Bagel": {
       "rating": 4.7,
-      "userRatingCount": 900,
+      "userRatingCount": 901,
       "weekdayDescriptions": [
         "Monday: 7:30 AM – 1:30 PM",
         "Tuesday: 7:30 AM – 1:30 PM",
@@ -670,7 +670,7 @@
     },
     "NEVERHOME COFFEE": {
       "rating": 4.8,
-      "userRatingCount": 95,
+      "userRatingCount": 96,
       "weekdayDescriptions": [
         "Monday: Closed",
         "Tuesday: Closed",
@@ -835,7 +835,7 @@
     },
     "Coat Check Coffee": {
       "rating": 4.7,
-      "userRatingCount": 1048,
+      "userRatingCount": 1049,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 4:00 PM",
         "Tuesday: 7:00 AM – 4:00 PM",
@@ -909,7 +909,7 @@
     },
     "Rivet Coffee - Westfield": {
       "rating": 4.6,
-      "userRatingCount": 514,
+      "userRatingCount": 515,
       "weekdayDescriptions": [
         "Monday: 7:00 AM – 3:00 PM",
         "Tuesday: 7:00 AM – 3:00 PM",
